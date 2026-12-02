@@ -1,0 +1,19 @@
+SWYNEX - TASK 2: EXPLORATORY DATA ANALYSIS
+================================================
+Rows: 891
+Columns: 15
+
+KEY INSIGHTS
+------------------------------
+1. Overall survival rate: 38.38%.
+2. female passengers had the highest observed survival rate (74.20%).
+3. Passenger class 1 had the highest observed survival rate (62.96%).
+4. Average passenger age: 29.70 years.
+5. Average passenger fare: 32.20.
+
+OUTLIER ANALYSIS (IQR METHOD)
+------------------------------
+age: 11 potential outliers; bounds = -6.69 to 64.81
+fare: 116 potential outliers; bounds = -26.72 to 65.63
+
+Interpretation note: IQR flags unusual values for review; it does not automatically mean the values are errors.
